@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Practice Quiz | MathMentor</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">Math<span>Mentor</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="topics.html">Topics</a></li>
+        <li><a href="practice.html" class="active">Practice</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="btn-primary nav-btn">Book a Session</a>
+      <button class="hamburger" id="hamburger">&#9776;</button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html">Home</a>
+      <a href="topics.html">Topics</a>
+      <a href="practice.html">Practice</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <div class="page-hero">
+    <div class="container">
+      <div class="section-label">Test Yourself</div>
+      <h1>Practice Quizzes</h1>
+      <p>Choose a topic and test your knowledge. Get instant feedback!</p>
+    </div>
+  </div>
+
+  <section class="quiz-section">
+    <div class="container">
+
+      <!-- TOPIC SELECTOR -->
+      <div class="quiz-selector" id="quizSelector">
+        <h2>Pick a Topic</h2>
+        <div class="topic-buttons">
+          <button class="topic-btn active" onclick="loadQuiz('numbers')">🔢 Whole Numbers</button>
+          <button class="topic-btn" onclick="loadQuiz('integers')">± Integers</button>
+          <button class="topic-btn" onclick="loadQuiz('fractions')">½ Fractions</button>
+          <button class="topic-btn" onclick="loadQuiz('exponents')">x² Exponents</button>
+          <button class="topic-btn" onclick="loadQuiz('algebra')">𝑥 Algebra</button>
+          <button class="topic-btn" onclick="loadQuiz('geometry')">△ Geometry</button>
+        </div>
+      </div>
+
+      <!-- QUIZ AREA -->
+      <div class="quiz-area" id="quizArea">
+        <div class="quiz-header">
+          <div class="quiz-title" id="quizTitle">🔢 Whole Numbers Quiz</div>
+          <div class="quiz-progress">
+            Question <span id="currentQ">1</span> of <span id="totalQ">5</span>
+          </div>
+        </div>
+        <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+
+        <div class="question-box" id="questionBox">
+          <p class="question-text" id="questionText"></p>
+          <div class="options" id="optionsContainer"></div>
+          <div class="feedback" id="feedback"></div>
+          <button class="btn-primary" id="nextBtn" onclick="nextQuestion()" style="display:none;">Next Question →</button>
+        </div>
+
+        <!-- SCORE SCREEN -->
+        <div class="score-screen" id="scoreScreen" style="display:none;">
+          <div class="score-circle" id="scoreCircle"></div>
+          <h2 id="scoreHeading"></h2>
+          <p id="scoreMessage"></p>
+          <div class="score-actions">
+            <button class="btn-primary" onclick="restartQuiz()">Try Again</button>
+            <a href="topics.html" class="btn-outline">Review Topics</a>
+            <a href="contact.html" class="btn-outline">Book a Tutor</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">Math<span>Mentor</span></a>
+        <p>Grade 9 CAPS-aligned mathematics tutoring.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Pages</h4>
+        <a href="index.html">Home</a>
+        <a href="topics.html">Topics</a>
+        <a href="practice.html">Practice</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 MathMentor.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

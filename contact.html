@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact | MathMentor</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">Math<span>Mentor</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="topics.html">Topics</a></li>
+        <li><a href="practice.html">Practice</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="btn-primary nav-btn">Book a Session</a>
+      <button class="hamburger" id="hamburger">&#9776;</button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html">Home</a>
+      <a href="topics.html">Topics</a>
+      <a href="practice.html">Practice</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <div class="page-hero">
+    <div class="container">
+      <div class="section-label">Get In Touch</div>
+      <h1>Book a Session</h1>
+      <p>One-on-one tutoring tailored to your exact needs.</p>
+    </div>
+  </div>
+
+  <section class="contact-section">
+    <div class="container contact-grid">
+
+      <div class="contact-info">
+        <h2>How We Can Help</h2>
+        <p>Whether you're preparing for a test, catching up after falling behind, or just want to strengthen your understanding — our tutors are here for you.</p>
+
+        <div class="info-cards">
+          <div class="info-card">
+            <div class="ic-icon">📅</div>
+            <div>
+              <h4>Flexible Scheduling</h4>
+              <p>Sessions available weekdays and weekends, morning to evening.</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="ic-icon">💻</div>
+            <div>
+              <h4>Online Sessions</h4>
+              <p>Learn from home via video call with a shared digital whiteboard.</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="ic-icon">📚</div>
+            <div>
+              <h4>CAPS Aligned</h4>
+              <p>All tutoring follows the South African CAPS curriculum for Grade 9.</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="ic-icon">🎯</div>
+            <div>
+              <h4>Targeted Help</h4>
+              <p>We focus on your specific weak areas, not a one-size-fits-all lesson.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="pricing-box">
+          <h3>Session Rates</h3>
+          <div class="pricing-row"><span>Single session (1 hour)</span><strong>R250</strong></div>
+          <div class="pricing-row"><span>4-session bundle</span><strong>R900</strong></div>
+          <div class="pricing-row"><span>8-session bundle</span><strong>R1 600</strong></div>
+          <p class="pricing-note">First session is free for new students!</p>
+        </div>
+      </div>
+
+      <div class="contact-form-wrap">
+        <h2>Send a Message</h2>
+        <div id="formSuccess" class="form-success" style="display:none;">
+          <div class="success-icon">✓</div>
+          <h3>Message Sent!</h3>
+          <p>Thanks for reaching out. We'll be in touch within 24 hours to confirm your session.</p>
+          <button class="btn-primary" onclick="resetForm()">Send Another</button>
+        </div>
+        <form id="contactForm" class="contact-form" onsubmit="handleSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" placeholder="Your full name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="e.g. 082 123 4567" />
+            </div>
+            <div class="form-group">
+              <label for="topic">Topic You Need Help With</label>
+              <select id="topic" name="topic">
+                <option value="">Select a topic...</option>
+                <option>Whole Numbers</option>
+                <option>Integers</option>
+                <option>Fractions &amp; Decimals</option>
+                <option>Exponents</option>
+                <option>Patterns</option>
+                <option>Algebra</option>
+                <option>Geometry</option>
+                <option>Data Handling</option>
+                <option>Multiple Topics / General</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group full-width">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us a bit about what you need help with, your availability, and any other details..." required></textarea>
+          </div>
+          <div class="form-group full-width">
+            <label class="checkbox-label">
+              <input type="checkbox" required />
+              <span>I agree to be contacted about tutoring sessions</span>
+            </label>
+          </div>
+          <button type="submit" class="btn-primary full-btn">Send Message →</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">Math<span>Mentor</span></a>
+        <p>Grade 9 CAPS-aligned mathematics tutoring.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Pages</h4>
+        <a href="index.html">Home</a>
+        <a href="topics.html">Topics</a>
+        <a href="practice.html">Practice</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 MathMentor. Curriculum content based on the Sasol Inzalo / Ukuqonda Grade 9 Learner Book (CC BY-NC 4.0).</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
